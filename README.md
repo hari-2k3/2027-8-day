@@ -4,7 +4,7 @@ The course page for @tech.it.easy._ (Tech, AI and Automation in Tamil).
 
 8 free YouTube lessons, roughly 1 hour a day, Dec 24–31, 2026 — finish the year ready for 2027. Includes a Stanford CS329Z Engineering AI Agents bonus course.
 
-- Live page: https://muse.ai/s/2027-course-page-xhs6xs9wrxgxrst/DbGoc_qRC2pMRsuSyxjB3afZLFDu52-mLNClzoTjQcE
+- Live page: https://tech-it-easy-2027-free-course.vercel.app/
 - YouTube playlist: https://www.youtube.com/playlist?list=PLYmweiPWdqew
 - Instagram: https://www.instagram.com/tech.it.easy._
 
