@@ -331,8 +331,6 @@
     .modal{padding:38px 26px 30px}
   }
 </style>
-<!-- Vercel Web Analytics -->
-<script defer src="/_vercel/insights/script.js"></script>
 </head>
 <body>
 
@@ -757,6 +755,12 @@ function bookmarkGuide(){
   var inApp = /Instagram|FBAN|FBAV|FB_IAB|Line\/|Twitter|Snapchat|TikTok|musical_ly/.test(ua);
   var isMac = /Macintosh|Mac OS X/.test(ua) && !isIOS;
   var isChromeIOS = /CriOS/.test(ua);
+  var browserName = /Edg\//.test(ua) ? "Microsoft Edge"
+    : /OPR\/|Opera/.test(ua) ? "Opera"
+    : /Firefox\/|FxiOS/.test(ua) ? "Firefox"
+    : /CriOS|Chrome\/|Chromium\//.test(ua) ? "Chrome"
+    : /Safari\//.test(ua) ? "Safari"
+    : "your browser";
 
   if(inApp){
     return {
@@ -773,7 +777,7 @@ function bookmarkGuide(){
   }
   if(isIOS && isChromeIOS){
     return {
-      intro:"You’re on Chrome — just two taps:",
+      intro:"You’re on " + browserName + " — just two taps:",
       keys:"",
       steps:[
         "Tap the <strong>⋯ menu</strong> at the bottom right",
@@ -794,7 +798,7 @@ function bookmarkGuide(){
   }
   if(isAndroid){
     return {
-      intro:"You’re on your phone — just two taps:",
+      intro:"You’re on " + browserName + " on your phone — just two taps:",
       keys:"",
       steps:[
         "Tap the <strong>⋮ menu</strong> at the top right",
@@ -805,7 +809,7 @@ function bookmarkGuide(){
   }
   if(isMac){
     return {
-      intro:"Press these two keys together — your browser’s “Add Bookmark” popup will open:",
+      intro:"You’re on " + browserName + " on Mac. Press these two keys together — " + browserName + "’s “Add Bookmark” popup will open:",
       keys:'<div class="keys"><kbd>⌘</kbd>+<kbd>D</kbd></div>',
       steps:[
         "Click <strong>Save</strong> / press <strong>Enter</strong> in the popup",
@@ -814,7 +818,7 @@ function bookmarkGuide(){
     };
   }
   return {
-    intro:"Press these two keys together — your browser’s “Add Bookmark” popup will open:",
+    intro:"You’re on " + browserName + ". Press these two keys together — " + browserName + "’s “Add Bookmark” popup will open:",
     keys:'<div class="keys"><kbd>Ctrl</kbd>+<kbd>D</kbd></div>',
     steps:[
       "Click <strong>Save</strong> / press <strong>Enter</strong> in the popup",
